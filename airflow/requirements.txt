@@ -1,0 +1,8 @@
+minio
+sqlalchemy
+psycopg2-binary
+scikit-learn
+xgboost
+matplotlib
+seaborn
+optuna
